@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Valeria ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sección de Entrada (Impacto Brutal) -->
+    <div class="intro" id="intro">
+        <div class="intro-content">
+            <h1 class="fade-in">Feliz Cumpleaños</h1>
+            <h2 class="shine">Mi Vale Bella ✨</h2>
+            <p class="subtext">Hoy es un día especial...</p>
+            <button class="btn-start" onclick="startExperience()">Haz clic amor 😏</button>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <div class="main" id="main">
+        
+        <!-- Galería Bonita con Carrusel Automático -->
+        <section class="gallery">
+            <h2 class="gallery-title">Te amooooo muchooo mi vale preciosa ❤️</h2>
+            <div class="carousel-wrapper">
+                <div class="carousel" id="carousel">
+                    <div class="slide">
+                        <img src="img/foto1.jpg" alt="Momento">
+                    </div>
+                    <div class="slide">
+                        <img src="img/foto2.jpg" alt="Momento">
+                    </div>
+                    <div class="slide">
+                        <img src="img/foto3.jpg" alt="Momento">
+                    </div>
+                    <div class="slide">
+                        <img src="img/foto4.jpg" alt="Momento">
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="prevSlide()">❮</button>
+                <button class="carousel-btn next" onclick="nextSlide()">❯</button>
+                <div class="carousel-dots" id="dots"></div>
+            </div>
+        </section>
+
+        <!-- Carta Digital -->
+        <section class="letter-section">
+            <div class="letter-card">
+                <h2 class="letter-title">Para mi niña en su cumpleaños 💌</h2>
+                <div class="letter-content">
+                    <p>Hoy celebramos un año más de tu vida, y yo celebro cada día que tengo la suerte de estar contigo.</p>
+                    <p>Desde que llegaste a mi vida todo cambió. Cada momento a tu lado es un regalo que atesoro, cada risa tuya es mi canción favorita, y cada abrazo tuyo es mi lugar seguro.</p>
+                    <p>En tu cumpleaños quiero que sepas que te amo con toda mi alma. Te amo por quien eres, por tu manera de ver la vida,tu locura, por tu corazón hermoso y por hacerme el hombre más feliz del mundo.</p>
+                    <p>Quiero estar siempre a tu lado, en los buenos y en los difíciles momentos. Quiero construir una vida contigo, formar una familia, crear historias que duren para siempre. Cada vez te amo más y más, y cada día me acerca más a ese momento en el que podamos estar juntos sin que nada nos separe.</p>
+                    <p>Muero por ti, por tu sonrisa, por tu presencia. Nadie nos va a separar, porque lo que sentimos es más fuerte que cualquier cosa. Eres mi presente y mi futuro.</p>
+                    <p class="signature">Feliz cumpleaños, mi vale hermosa. <br> Siempre tu Maykol soy todo tuyo jjsjs❤️</p>
+                </div>
+            </div>
+        </section>
+                                    
+        <!-- Contador -->
+        <section class="counter-section">
+            <div class="counter-box">
+                <h2 id="counter-days">0</h2>
+                <p>Días haciendo historia juntos ❤️</p>
+            </div>
+        </section>
+
+        <!-- Torta Animada CSS -->
+        <section class="cake-section">
+            <h2 class="section-title">Pide un deseo 🎂</h2>
+            <div class="cake-container">
+                <div class="cake" onclick="makeWish()">
+                    <div class="plate"></div>
+                    <div class="layer layer-bottom"></div>
+                    <div class="layer layer-middle"></div>
+                    <div class="layer layer-top"></div>
+                    <div class="icing"></div>
+                    <div class="drip drip1"></div>
+                    <div class="drip drip2"></div>
+                    <div class="drip drip3"></div>
+                    <div class="candle">
+                        <div class="flame" id="flame"></div>
+                    </div>
+                </div>
+            </div>
+            <p id="wish-text" class="wish-message"></p>
+        </section>
+
+        <!-- Final Potente -->
+        <section class="final-section">
+            <h1 class="final-msg">Gracias por existir ❤️</h1>
+            <div class="hearts-container" id="hearts-container"></div>
+        </section>
+
+        <!-- Reproductor de Música (Invisible/Controlado) -->
+        <div class="music-control" onclick="toggleMusic()">
+            <span id="music-icon">🎵</span>
+            <span class="music-text">Nuestra canción</span>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="music/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
